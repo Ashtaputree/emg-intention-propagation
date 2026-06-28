@@ -1,0 +1,11 @@
+Segment Mode,Model,Accuracy,Macro-F1
+forearm_only,RF,0.9066 ± 0.0109,0.3501 ± 0.0653
+forearm_only,KNN,0.8952 ± 0.0236,0.3194 ± 0.0198
+forearm_only,SVM,0.8728 ± 0.0584,0.2915 ± 0.0325
+forearm_only,LDA,0.8664 ± 0.0858,0.3618 ± 0.0359
+forearm_only,Ensemble,0.9042 ± 0.0172,0.3378 ± 0.0151
+fused,RF,0.9089 ± 0.0046,0.3747 ± 0.1447
+fused,KNN,0.8987 ± 0.0229,0.3415 ± 0.0184
+fused,SVM,0.8804 ± 0.0326,0.2634 ± 0.0783
+fused,LDA,0.8662 ± 0.0846,0.3544 ± 0.0432
+fused,Ensemble,0.9051 ± 0.0157,0.3487 ± 0.0493

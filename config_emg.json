@@ -1,0 +1,12 @@
+{
+  "sampling_rate_hz": 1000,
+  "window_ms": 200,
+  "hop_ms": 100,
+  "bandpass_hz": [
+    20,
+    450
+  ],
+  "notch_hz": 50,
+  "n_channels_default": 8,
+  "random_Seed": 42
+}

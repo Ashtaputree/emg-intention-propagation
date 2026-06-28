@@ -1,0 +1,7 @@
+Model,Params,Accuracy,Macro_F1,Weighted_F1,Time_sec
+KNN,"k=5, weights=uniform",0.9632,0.8309,0.9616,17.09
+RF,trees=100,0.9535,0.7779,0.9489,36.06
+SVM,"C=1.0, class_weight=balanced",0.8852,0.5077,0.8909,1703.56
+LDA,solver=svd,0.9022,0.472,0.8933,1.67
+LDA,solver=lsqr,0.9021,0.4606,0.892,1.41
+LDA,solver=eigen,0.9021,0.4606,0.892,2.35

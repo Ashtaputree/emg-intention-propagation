@@ -1,0 +1,35 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Large NumPy arrays (data/checkpoints)
+*.npy
+*.npz
+
+# MATLAB specific temporary / auto-generated files
+*.asv
+*.slxc
+*.mex*
+*.log
+
+# NinaPro raw data / datasets
+data/
+*.mat
+
+# Compressed archives
+*.zip
+*.tar.gz
+*.rar
+
+# virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# IDE / OS settings
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

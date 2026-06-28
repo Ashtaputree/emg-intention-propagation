@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EMG Intention Decoder Simulator</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <!-- Three.js CDN -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <div class="layout">
+        <header>
+            <div class="brand">
+                <div class="pulse-dot"></div>
+                <h1>LIVE INTENTION PROPAGATION SIMULATOR</h1>
+            </div>
+            <div class="status">
+                <span class="badge connected">SYSTEM NOMINAL</span>
+            </div>
+        </header>
+
+        <main>
+            <div class="control-panel panel">
+                <h2>Telemetry</h2>
+                <div class="metric">
+                    <span class="label">Confidence Score</span>
+                    <span class="value" id="confidence-val">0.0%</span>
+                    <div class="progress-bar"><div class="fill" id="confidence-bar" style="width: 0%;"></div></div>
+                </div>
+                <div class="metric">
+                    <span class="label">Current Prediction</span>
+                    <span class="value highlight" id="pred-class-val">Rest</span>
+                </div>
+                <div class="metric">
+                    <span class="label">Ground Truth</span>
+                    <span class="value" id="true-class-val">Rest</span>
+                </div>
+
+                <div class="spacer"></div>
+                
+                <h2>Model Configuration</h2>
+                <ul class="settings">
+                    <li>Input: <span>DB7 Fused (172 Features)</span></li>
+                    <li>Sensors: <span class="active">Forearm + Upper Arm</span></li>
+                    <li>Classifier: <span>K-Nearest Neighbors (KNN)</span></li>
+                    <li>Update Rate: <span>200ms</span></li>
+                </ul>
+            </div>
+
+            <div class="simulator panel">
+                <div id="three-container"></div>
+                <div class="overlay-text">ROBOTIC PROXY - WRIST SEGMENT</div>
+            </div>
+
+            <div class="signals-panel panel">
+                <h2>Sensor Activation (Mock)</h2>
+                <div class="chart-container">
+                    <canvas id="signalChart"></canvas>
+                </div>
+                <div class="sensor-legend">
+                    <div><span class="dot upper"></span> Upper Arm Proximal</div>
+                    <div><span class="dot flexor"></span> Forearm Flexor</div>
+                    <div><span class="dot extensor"></span> Forearm Extensor</div>
+                </div>
+            </div>
+        </main>
+        
+        <footer>
+            <button id="start-btn" class="btn primary">Start Live Feed</button>
+            <button id="stop-btn" class="btn secondary">Pause Feed</button>
+        </footer>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>

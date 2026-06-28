@@ -1,0 +1,1 @@
+{"forearm_only_RF": true, "forearm_only_KNN": true, "forearm_only_SVM": true, "forearm_only_LDA": true, "forearm_only_Ensemble": true, "fused_RF": true, "fused_KNN": true, "fused_SVM": true, "fused_LDA": true, "fused_Ensemble": true}
